@@ -18,9 +18,6 @@ func CalculateBudget(days int, costPerDay float64) (float64, error) {
 	return budget, nil
 }
 
-// AddExtra добавляет резерв денег через указатель.
-// Входные: указатель на бюджет, процент резерва (0-100).
-// Меняет значение через указатель, возвращает ошибку если данные неправильные.
 func AddExtra(budget *float64, percent float64) error {
 	if budget == nil {
 		return fmt.Errorf("указатель не может быть nil")
@@ -34,9 +31,6 @@ func AddExtra(budget *float64, percent float64) error {
 	return nil
 }
 
-// FormatBudget форматирует бюджет в красивую строку.
-// Входные: название города, сумма в тенге.
-// Возвращает: отформатированную строку или ошибку.
 func FormatBudget(city string, budget float64) (string, error) {
 	if city == "" {
 		return "", fmt.Errorf("город не может быть пустым")
