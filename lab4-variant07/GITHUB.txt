@@ -1,0 +1,85 @@
+# GitHub - Выложить проект
+
+## ⚠️ ВАЖНО: Git НЕ УСТАНОВЛЕН!
+
+Сначала установи Git:
+1. Открыть: https://git-scm.com/download/win
+2. Нажать кнопку скачивания (зеленая, "Download")
+3. Запустить загруженный файл (Git-xxx.exe)
+4. Нажимать NEXT, NEXT, NEXT до конца
+5. ПЕРЕЗАГРУЗИТЬ КОМПЬЮТЕР!
+
+После перезагрузки команды ниже будут работать.
+
+---
+
+## После установки Git:
+
+### 1. Открыть https://github.com
+
+### 2. Создать репо
+- Нажать + (вверху справа)
+- Выбрать "New repository"
+- Name: lab4-variant07
+- Public
+- Create
+
+### 3. Открыть PowerShell в папке проекта
+
+Правой мышкой на папку lab4-variant07 → "Open PowerShell here"
+
+### 4. КОПИРОВАТЬ И ВСТАВЛЯТЬ ТОЛЬКО ТО ЧТО ПОСЛЕ ">"
+
+Вот первая команда:
+
+git config --global user.name "ali2107-ss"
+
+Скопировать эту строку → в PowerShell → Enter
+
+Вот вторая:
+
+git config --global user.email "ali2107idai@gmail.com"
+
+Скопировать → в PowerShell → Enter
+
+Вот третья:
+
+git init
+
+Скопировать → в PowerShell → Enter
+
+Вот четвёртая:
+
+git add .
+
+Скопировать → в PowerShell → Enter
+
+Вот пятая:
+
+git commit -m "Lab 4 variant 7"
+
+Скопировать → в PowerShell → Enter
+
+Вот шестая:
+
+git remote add origin https://github.com/ali2107-ss/lab4-variant07.git
+
+Скопировать → в PowerShell → Enter
+
+Вот седьмая:
+
+git branch -M main
+
+Скопировать → в PowerShell → Enter
+
+Вот восьмая (последняя):
+
+git push -u origin main
+
+Скопировать → в PowerShell → Enter
+
+Может попросить пароль GitHub - введи.
+
+## ГОТОВО!
+
+Твой репо: https://github.com/ali2107-ss/lab4-variant07
